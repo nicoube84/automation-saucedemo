@@ -4,7 +4,7 @@ from pages.login_page import LoginPage
 from pages.inventory_page import InventoryPage
 from pages.cart_page import CartPage
 
-from utils.reader import read_productos_json
+from utils.reader import read_products_json
 from utils.logger import logger
 
 def test_cart(driver):
@@ -24,7 +24,7 @@ def test_cart(driver):
         logger.info("Ingresando a la pagina de inventario")
         
         logger.info("Leyendo el primer producto del JSON")
-        producto = read_productos_json()[0]
+        producto = read_products_json()[0]
         print(producto)
         
         logger.info("Agregando producto del JSON al carrito")

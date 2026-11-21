@@ -1,0 +1,70 @@
+2026-11-21 11:46:19,166 INFO talento_tech - Inicializando la prueba de carrito
+2026-11-21 11:46:19,166 INFO talento_tech - Ingresando a la pagina web de prueba
+2026-11-21 11:46:19,519 INFO talento_tech - Iniciando sesion con credenciales validas
+2026-11-21 11:46:19,787 INFO talento_tech - Sesion iniciada correctamente
+2026-11-21 11:46:19,787 INFO talento_tech - Ingresando a la pagina de inventario
+2026-11-21 11:46:19,787 INFO talento_tech - Leyendo el primer producto del JSON
+2026-11-21 11:46:19,798 INFO talento_tech - Agregando producto del JSON al carrito
+2026-11-21 11:46:20,067 INFO talento_tech - Prueba de contador de carrito validad
+2026-11-21 11:46:20,067 INFO talento_tech - Ir a la pagina del carrito
+2026-11-21 11:46:20,159 INFO talento_tech - Prueba del nombre del producto en carrito contra JSON validada
+2026-11-21 11:46:20,181 INFO talento_tech - Prueba del precio del producto en carrito contra JSON validada
+2026-11-21 11:46:23,283 INFO talento_tech - Inicializando la prueba de Inventario
+2026-11-21 11:46:23,283 INFO talento_tech - Ingresando a la pagina web
+2026-11-21 11:46:23,639 INFO talento_tech - Ingresando credenciales para iniciar sesion
+2026-11-21 11:46:23,914 INFO talento_tech - Sesion iniciada correctamente
+2026-11-21 11:46:23,967 INFO talento_tech - Productos de la pagina web capturados
+2026-11-21 11:46:23,967 INFO talento_tech - Prueba de cantidad de productos validada
+2026-11-21 11:46:24,023 INFO talento_tech - Prueba de integradad de la informacion de los productos validada
+2026-11-21 11:46:24,042 INFO talento_tech - Prueba de visibilidad del menu en la pagina validada
+2026-11-21 11:46:34,060 ERROR talento_tech - Error durante la prueba de Inventario
+Traceback (most recent call last):
+  File "D:\NICOLÁS\TRABAJO AFIP\MATERIAL CAPACITACIÓN\TALENTO TECH GCBA\AUTOMATIZACIÓN QA\preentrega\tests\test_inventory.py", line 31, in test_inventory
+    assert inventory_page.filtro_visible()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\NICOLÁS\TRABAJO AFIP\MATERIAL CAPACITACIÓN\TALENTO TECH GCBA\AUTOMATIZACIÓN QA\preentrega\pages\inventory_page.py", line 30, in filtro_visible
+    filtro = self.driver.find_element(By.ID,"product_sort_container")
+  File "C:\Users\nicou\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 914, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\nicou\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 506, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\nicou\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.NoSuchElementException: Message: no such element: Unable to locate element: {"method":"css selector","selector":"[id="product_sort_container"]"}
+  (Session info: chrome=157.0.8103.51); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff6e026d655]
+	(No symbol) [0x7ff6e0164790]
+	(No symbol) [0x7ff6dffd2fb3]
+	(No symbol) [0x7ff6e08161e1]
+	(No symbol) [0x7ff6e081643c]
+	(No symbol) [0x7ff6e0844337]
+	(No symbol) [0x7ff6e0006bf1]
+	(No symbol) [0x7ff6dffec109]
+	(No symbol) [0x7ff6dffed433]
+	(No symbol) [0x7ff6e0707041]
+	(No symbol) [0x7ff6e0725c76]
+	(No symbol) [0x7ff6e071c340]
+	(No symbol) [0x7ff6e039c9be]
+	(No symbol) [0x7ff6e0172fa5]
+	(No symbol) [0x7ff6e016e2d4]
+	(No symbol) [0x7ff6e016e464]
+	(No symbol) [0x7ff6e015731c]
+	(No symbol) [0x7ff9fb55dda7]
+	(No symbol) [0x7ff9fc419c5c]
+
+2026-11-21 11:46:37,245 INFO talento_tech - Iniciando prueba de login
+2026-11-21 11:46:37,652 INFO talento_tech - Pagina abierta correctamente
+2026-11-21 11:46:38,049 INFO talento_tech - Ingreso de credenciales
+2026-11-21 11:46:38,124 INFO talento_tech - Login exitoso
+2026-11-21 11:46:41,394 INFO talento_tech - Iniciando prueba de login
+2026-11-21 11:46:41,750 INFO talento_tech - Pagina abierta correctamente
+2026-11-21 11:46:42,041 INFO talento_tech - Ingreso de credenciales
+2026-11-21 11:46:42,069 INFO talento_tech - Prueba de mensaje de error valida
+2026-11-21 11:46:45,104 INFO talento_tech - Iniciando prueba de login
+2026-11-21 11:46:45,437 INFO talento_tech - Pagina abierta correctamente
+2026-11-21 11:46:45,704 INFO talento_tech - Ingreso de credenciales
+2026-11-21 11:46:45,736 INFO talento_tech - Prueba de mensaje de error valida
