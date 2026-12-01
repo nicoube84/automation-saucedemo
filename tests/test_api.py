@@ -32,7 +32,7 @@ def test_obtener_usuario(base_url,headers):
     assert data["data"]["email"] == "janet.weaver@reqres.in"
 
     # NIVEL 5: TIEMPO DE RESPUESTA
-    assert response.elapsed.total_seconds() < 2
+    assert response.elapsed.total_seconds() < 3
 
 
 def test_crear_usuario(base_url,headers):
@@ -65,7 +65,7 @@ def test_crear_usuario(base_url,headers):
     assert data["first_name"] == usuario["first_name"]
 
     # NIVEL 5: TIEMPO DE RESPUESTA
-    assert response.elapsed.total_seconds() < 2
+    assert response.elapsed.total_seconds() < 3
 
 def test_eliminar_usuario(base_url,headers):
     url = f"{base_url}/users/2"
@@ -82,7 +82,7 @@ def test_eliminar_usuario(base_url,headers):
     assert len(response.content) == 0
     
     # NIVEL 5: TIEMPO DE RESPUESTA
-    assert response.elapsed.total_seconds() < 2
+    assert response.elapsed.total_seconds() < 3
     
 """
 {

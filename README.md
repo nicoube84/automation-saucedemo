@@ -25,6 +25,10 @@ Instalar las dependecias:
     pip install pytest-html
     ```
 
+    ```python
+    pip install pytest-check
+    ```    
+
 ## Ejecutar las pruebas
     ```python
     pytest
