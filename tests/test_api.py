@@ -64,7 +64,7 @@ def test_crear_usuario(base_url,headers):
     check.equal(data["email"],usuario["email"]) # assert data["email"] == usuario["email"]
     check.equal(data["first_name"],usuario["first_name"]) # assert data["first_name"] == usuario["first_name"]
 
-    # NIVEL 5: TIEMPO DE RESPUESTA
+    # NIVEL 5 TIEMPO DE RESPUESTA
     assert response.elapsed.total_seconds() < 3
 
 def test_eliminar_usuario(base_url,headers):
