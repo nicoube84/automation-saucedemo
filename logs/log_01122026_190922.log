@@ -1,0 +1,72 @@
+2026-12-01 19:09:26,075 INFO talento_tech - Inicializando la prueba de carrito
+2026-12-01 19:09:26,075 INFO talento_tech - Ingresando a la pagina web de prueba
+2026-12-01 19:09:26,363 INFO talento_tech - Iniciando sesion con credenciales validas
+2026-12-01 19:09:26,583 INFO talento_tech - Sesion iniciada correctamente
+2026-12-01 19:09:26,583 INFO talento_tech - Ingresando a la pagina de inventario
+2026-12-01 19:09:26,583 INFO talento_tech - Leyendo el primer producto del JSON
+2026-12-01 19:09:26,584 INFO talento_tech - Agregando producto del JSON al carrito
+2026-12-01 19:09:26,748 INFO talento_tech - Prueba de contador de carrito validad
+2026-12-01 19:09:26,748 INFO talento_tech - Ir a la pagina del carrito
+2026-12-01 19:09:26,896 INFO talento_tech - Prueba del nombre del producto en carrito contra JSON validada
+2026-12-01 19:09:26,914 INFO talento_tech - Prueba del precio del producto en carrito contra JSON validada
+2026-12-01 19:09:29,820 INFO talento_tech - Inicializando la prueba de Inventario
+2026-12-01 19:09:29,821 INFO talento_tech - Ingresando a la pagina web
+2026-12-01 19:09:30,130 INFO talento_tech - Ingresando credenciales para iniciar sesion
+2026-12-01 19:09:30,383 INFO talento_tech - Sesion iniciada correctamente
+2026-12-01 19:09:30,434 INFO talento_tech - Productos de la pagina web capturados
+2026-12-01 19:09:30,434 INFO talento_tech - Prueba de cantidad de productos validada
+2026-12-01 19:09:30,487 INFO talento_tech - Prueba de integradad de la informacion de los productos validada
+2026-12-01 19:09:30,505 INFO talento_tech - Prueba de visibilidad del menu en la pagina validada
+2026-12-01 19:09:30,521 INFO talento_tech - Prueba de visibilidad del filtro en la pagina validada
+2026-12-01 19:09:33,268 INFO talento_tech - Iniciando prueba de login
+2026-12-01 19:09:33,539 INFO talento_tech - Pagina abierta correctamente
+2026-12-01 19:09:33,762 INFO talento_tech - Ingreso de credenciales
+2026-12-01 19:09:33,809 INFO talento_tech - Login exitoso
+2026-12-01 19:09:36,619 INFO talento_tech - Iniciando prueba de login
+2026-12-01 19:09:36,912 INFO talento_tech - Pagina abierta correctamente
+2026-12-01 19:09:37,147 INFO talento_tech - Ingreso de credenciales
+2026-12-01 19:09:37,175 ERROR talento_tech - Error durante la prueba de login
+Traceback (most recent call last):
+  File "D:\NICOLÁS\TRABAJO AFIP\MATERIAL CAPACITACIÓN\TALENTO TECH GCBA\AUTOMATIZACIÓN QA\preentrega\tests\test_login.py", line 26, in test_login
+    assert "Epic sadfacea" in error
+AssertionError: assert 'Epic sadfacea' in 'Epic sadface: Username and password do not match any user in this service'
+2026-12-01 19:09:45,418 INFO talento_tech - Iniciando prueba de login
+2026-12-01 19:09:45,717 INFO talento_tech - Pagina abierta correctamente
+2026-12-01 19:09:45,972 INFO talento_tech - Ingreso de credenciales
+2026-12-01 19:09:46,019 ERROR talento_tech - Error durante la prueba de login
+Traceback (most recent call last):
+  File "D:\NICOLÁS\TRABAJO AFIP\MATERIAL CAPACITACIÓN\TALENTO TECH GCBA\AUTOMATIZACIÓN QA\preentrega\tests\test_login.py", line 26, in test_login
+    assert "Epic sadfacea" in error
+AssertionError: assert 'Epic sadfacea' in 'Epic sadface: Username and password do not match any user in this service'
+2026-12-01 19:09:54,005 INFO talento_tech - Iniciando prueba de login
+2026-12-01 19:09:54,304 INFO talento_tech - Pagina abierta correctamente
+2026-12-01 19:09:54,576 INFO talento_tech - Ingreso de credenciales
+2026-12-01 19:09:54,606 ERROR talento_tech - Error durante la prueba de login
+Traceback (most recent call last):
+  File "D:\NICOLÁS\TRABAJO AFIP\MATERIAL CAPACITACIÓN\TALENTO TECH GCBA\AUTOMATIZACIÓN QA\preentrega\tests\test_login.py", line 26, in test_login
+    assert "Epic sadfacea" in error
+AssertionError: assert 'Epic sadfacea' in 'Epic sadface: Username and password do not match any user in this service'
+2026-12-01 19:09:57,717 INFO talento_tech - Iniciando prueba de login
+2026-12-01 19:09:58,550 INFO talento_tech - Pagina abierta correctamente
+2026-12-01 19:09:58,787 INFO talento_tech - Ingreso de credenciales
+2026-12-01 19:09:58,816 ERROR talento_tech - Error durante la prueba de login
+Traceback (most recent call last):
+  File "D:\NICOLÁS\TRABAJO AFIP\MATERIAL CAPACITACIÓN\TALENTO TECH GCBA\AUTOMATIZACIÓN QA\preentrega\tests\test_login.py", line 26, in test_login
+    assert "Epic sadfacea" in error
+AssertionError: assert 'Epic sadfacea' in 'Epic sadface: Username and password do not match any user in this service'
+2026-12-01 19:10:06,976 INFO talento_tech - Iniciando prueba de login
+2026-12-01 19:10:07,757 INFO talento_tech - Pagina abierta correctamente
+2026-12-01 19:10:08,104 INFO talento_tech - Ingreso de credenciales
+2026-12-01 19:10:08,141 ERROR talento_tech - Error durante la prueba de login
+Traceback (most recent call last):
+  File "D:\NICOLÁS\TRABAJO AFIP\MATERIAL CAPACITACIÓN\TALENTO TECH GCBA\AUTOMATIZACIÓN QA\preentrega\tests\test_login.py", line 26, in test_login
+    assert "Epic sadfacea" in error
+AssertionError: assert 'Epic sadfacea' in 'Epic sadface: Username and password do not match any user in this service'
+2026-12-01 19:10:16,473 INFO talento_tech - Iniciando prueba de login
+2026-12-01 19:10:16,805 INFO talento_tech - Pagina abierta correctamente
+2026-12-01 19:10:17,044 INFO talento_tech - Ingreso de credenciales
+2026-12-01 19:10:17,075 ERROR talento_tech - Error durante la prueba de login
+Traceback (most recent call last):
+  File "D:\NICOLÁS\TRABAJO AFIP\MATERIAL CAPACITACIÓN\TALENTO TECH GCBA\AUTOMATIZACIÓN QA\preentrega\tests\test_login.py", line 26, in test_login
+    assert "Epic sadfacea" in error
+AssertionError: assert 'Epic sadfacea' in 'Epic sadface: Username and password do not match any user in this service'
